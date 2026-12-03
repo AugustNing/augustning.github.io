@@ -29,11 +29,12 @@ I received my PhD from Princeton University where I was advised by [Prof. David 
 
 ### **News**
 
-* Nov 2026 - I will be speaking at the [The Future of Sustainable Computing
+* Nov 2026 - Serving on the ISCA 2027 Light PC
+* Nov 2026 - Ppeaking at the [The Future of Sustainable Computing
 Symposium](https://thefutureofsuscomp2026.h-its.org/) at HITS
-* Nov 2026 - I will be attending MICRO 2026! I will be presenting at the Job Candidate Showcase and Sustainability workshop.
+* Nov 2026 - Attending MICRO 2026! I am presenting at the Job Candidate Showcase and Sustainability workshop
 * Sep 2026 - I am co-teaching [CS 471 Advanced Multiprocessor Architecture](https://parsa.epfl.ch/course-info/cs471/) with Prof. Babak Falsafi
-* Aug 2026 - I am serving as the Web Chair for ISCA 2027
+* Aug 2026 - I am serving as the Web Chair for ISCA 2027.
 * Jul 2026 - One paper accepted at MICRO 2026!
 * Jun 2026 - Two papers accepted at HotInfra 2026 (@ ISCA 2026)!
 * May 2026 - Serving on the HotCarbon 2026 PC
@@ -52,7 +53,7 @@ Symposium](https://thefutureofsuscomp2026.h-its.org/) at HITS
 ### **Research Interests**
 My research focuses on computer architecture and systems under (very broadly defined) economics constraints. I am interested in how factors such as semiconductor manufacturing, economic trends, and policies/regulations ultimately affect chip and system designs. During my postdoc, I continue this thrust in the context of post-Moore's datacenters.
 
-Closer to traditional computer architecture, I am interested in energy and cost efficiency, chiplet architectures, software-hardware co-design ([DECADES Project](https://decades.cs.princeton.edu/)) and sys for ML ([SAIL@Princeton](https://sysml.cs.princeton.edu/index.html)).
+Closer to traditional computer architecture, I am interested in energy and cost efficiency, datacenter architecture ([PolyRack](https://polyrack.epfl.ch/)), chiplets, software-hardware co-design ([DECADES Project](https://decades.cs.princeton.edu/)) and sys for ML ([SAIL@Princeton](https://sysml.cs.princeton.edu/index.html)).
 
 ***
 <!-- authors, "title in quotes,", *conference in italics*, city, state, country, month year -->
