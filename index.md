@@ -30,7 +30,7 @@ I received my PhD from Princeton University where I was advised by [Prof. David 
 ### **News**
 
 * Nov 2026 - Serving on the ISCA 2027 Light PC
-* Nov 2026 - Ppeaking at the [The Future of Sustainable Computing
+* Nov 2026 - Speaking at the [The Future of Sustainable Computing
 Symposium](https://thefutureofsuscomp2026.h-its.org/) at HITS
 * Nov 2026 - Attending MICRO 2026! I am presenting at the Job Candidate Showcase and Sustainability workshop
 * Sep 2026 - I am co-teaching [CS 471 Advanced Multiprocessor Architecture](https://parsa.epfl.ch/course-info/cs471/) with Prof. Babak Falsafi
